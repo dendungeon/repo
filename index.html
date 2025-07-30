@@ -1,77 +1,29 @@
-
 <!DOCTYPE html>
 <html>
+<head>
+    <link rel="stylesheet" href="style.css">
 
-    <head>
-
-        <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f4f4f4;
-            color: #333;
-            padding: 20px;
+    <script>
+        function showLogin() {
+            let u = document.getElementById("uname").value;
+            let p = document.getElementById("pword").value;
+            alert("Username: " + u + "\nPassword: " + p);
         }
-
-        h1 {
-            color: #4285F4;
-        }
-
-        form {
-            background: #fff;
-            padding: 20px;
-            border-radius: 8px;
-            width: 300px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-            padding-right: 20px;
-            margin-right: 30px;
-        }
-
-        input[type="text"], input[type="password"] {
-            width: 100%;
-            padding: 10px;
-            margin: 6px 0;
-            border: 1px solid #ccc;
-            border-radius: 4px;
-        }
-
-        button {
-            background-color: #4285F4;
-            color: white;
-            border: none;
-            padding: 10px 20px;
-            margin-top: 10px;
-            border-radius: 4px;
-            cursor: pointer;
-        }
-
-        button:hover {
-            background-color: #3367D6;
-        }
-    </style>
-<script>
-
-function showLogin()
-{
-    u = document.getElementById("uname").value;
-    p = document.getElementById("pword").value;
-    alert("Username: " + u + "\n Password: " + p);
-
-}
-</script>
-    </head>
+    </script>
+</head>
 
 <body>
     <h1>GOOGLE</h1>
     <h3>Login</h3>
-<form>
-    <label for="uname">User Name </label><br>
-    <input type="text"id="uname" name="uname"><br><br>
 
-    <label for="uname">User Name </label><br>
-    <input type="text"id="uname" name="uname"><br><br>
+    <form>
+        <label for="uname">User Name</label><br>
+        <input type="text" id="uname" name="uname"><br><br>
 
-    <button type="button"value="Login" onclick="showLogin"></button>
-</form>
+        <label for="pword">Password</label><br>
+        <input type="password" id="pword" name="pword"><br><br>
 
+        <button type="button" onclick="showLogin()">Login</button>
+    </form>
 </body>
 </html>
